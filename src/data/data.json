@@ -1,0 +1,32 @@
+{
+  "impacto_total": 12483920,
+  "breakdown": [
+    { "canal": "TV Globo", "percent": 48, "pessoas": 5992270 },
+    { "canal": "GloboNews", "percent": 23, "pessoas": 2871290 },
+    { "canal": "Digital / Portais", "percent": 19, "pessoas": 2371940 },
+    { "canal": "Influência / Social", "percent": 10, "pessoas": 149420 }
+  ],
+  "ultima_insercao": {
+    "canal": "GloboNews",
+    "programa": "Jornal das 10",
+    "horario": "2025-10-31 22:00",
+    "formato": "Filme 30s ENGIE – Segurança Energética",
+    "alcance": 1800000,
+    "status": "confirmado",
+    "observacao": "Falha técnica 30/10, compensação acordada + bonificação extra solicitada para 31/10."
+  },
+  "proximos_passos": [
+    {
+      "quando": "2025-10-31 22:00",
+      "canal": "GloboNews",
+      "programa": "Jornal das 10",
+      "nota": "Compensação bonificada após não-exibição do dia 30/10."
+    },
+    {
+      "quando": "2025-11-01 20:30",
+      "canal": "Globo",
+      "programa": "Em Pauta",
+      "nota": "Exibição adicional solicitada; pendente confirmação final."
+    }
+  ]
+}
